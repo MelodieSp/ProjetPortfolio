@@ -1,0 +1,171 @@
+:root {
+    --bg-color: #FEF6DD;
+    --accent-color: #B7A261;
+    --accent-light: #FFF9E6;
+    --bg-secondary: #F9F6EA;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+}
+.portfolio-title {
+    font-family: "Sigmar One", sans-serif;
+    font-weight: 800;
+    font-size: 2rem;
+    color: var(--accent-color);
+    letter-spacing: 2px;
+}
+.light-bulb-circle {
+    background-color: var(--accent-color);
+}
+.card {
+    border: 2px solid var(--accent-color) !important;
+    border-radius: 15px !important;
+}
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border: 3px solid var(--accent-color);
+    object-fit: cover;
+}
+.badge-custom {
+    background-color: var(--accent-light);
+    border: 2px solid var(--accent-color);
+    border-radius: 10px;
+    padding: 0.4rem 1rem;
+    color: var(--accent-color);
+}
+.social-icon {
+    width: 40px;
+    height: 40px;
+    border: 2px solid var(--accent-color);
+    color: var(--accent-color);
+    transition: all 0.3s;
+}
+.social-icon:hover {
+    background-color: var(--accent-color);
+    color: white;
+    transform: translateY(-2px);
+}
+.contact-section {
+    background-color: var(--bg-secondary);
+    border-radius: 10px;
+    padding: 1rem;
+}
+.contact-item i {
+    color: var(--accent-color);
+    width: 20px;
+}
+.btn-resume {
+    background-color: #E0CE93;
+    border: var(--accent-color);
+    border-radius: 10px;
+    color: #403D22;
+}
+.btn-resume:hover {
+    background-color: #5a5240;
+    color: white;
+}
+.content-section {
+    display: none;
+}
+.content-section.active {
+    display: block;
+}
+.section-title {
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+.service-icon,
+.education-year {
+    color: var(--accent-color);
+}
+.service-card:hover,
+.project-card:hover,
+.skill-card:hover {
+    transform: translateY(-5px);
+    transition: transform 0.3s;
+}
+.service-card .card-body {
+    overflow: hidden;
+}
+.skill-card {
+    border-radius: 14px;
+    background: #fff;
+}
+.icon-box {
+    aspect-ratio: 1 / 1;
+    width: 4em;
+    border: 1px solid #B7A261;
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 0 12px rgba(255, 152, 0, 0.6);
+
+}
+.experience-item {
+    border-left: 4px solid var(--accent-color) !important;
+}
+.logo-circle {
+    width: 50px;
+    height: 50px;
+}
+
+.service-card,
+.project-card {
+    background-color: var(--bg-secondary);
+}
+.project-placeholder {
+    height: 200px;
+    border-radius: 10px;
+}
+.project-link {
+    color: #0066cc;
+    text-decoration: underline;
+}
+.project-link:hover {
+    color: #0052a3;
+    text-decoration: underline;
+}
+.form-control {
+    border: 2px solid var(--accent-color) !important;
+    border-radius: 10px !important;
+}
+.form-control:focus {
+    border-color: var(--accent-color) !important;
+    box-shadow: 0 0 0 0.2rem rgba(107, 95, 75, 0.25) !important;
+}
+.nav-sidebar {
+    position: sticky;
+    top: 20px;
+}
+.nav-item {
+    flex-direction: column;
+    text-decoration: none;
+    color: #333;
+    border-radius: 10px;
+    transition: all 0.3s;
+}
+.nav-item i {
+    font-size: 1.2rem;
+}
+.nav-item span {
+    font-size: 0.75rem;
+}
+.nav-item:hover {
+    background-color: var(--accent-light);
+    color: var(--accent-color);
+}
+.nav-item.active {
+    background-color: var(--accent-color);
+    color: white;
+    padding: 4px;
+}
+.nav-item.active:hover {
+    background-color: #5a5240;
+}
+@media (max-width: 992px) {
+    .nav-sidebar {
+        position: relative;
+    }
+}

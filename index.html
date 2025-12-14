@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - REY Mélodie</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Sigmar+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="container-fluid py-3">
+        <div class="row align-items-center">
+            <div class="col-4 text-center">
+                <h1 class="portfolio-title mb-0">PORTFOLIO</h1>
+            </div>
+            <div class="col-6">
+            </div>
+            <div class="col-2">
+                <div class="logo-circle light-bulb-circle text-white rounded-circle d-flex align-items-center justify-content-center">
+                    <i class="fas fa-lightbulb fs-4 text-white" cursor: pointer;"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <div class="container-fluid px-4 py-4">
+        <div class="row g-4">
+            <!-- Left Sidebar - Profile Section -->
+            <div class="col-lg-3">
+                <div class="card h-auto p-4">
+                    <!-- Profile Picture -->
+                    <div class="text-center mb-3">
+                        <img src="./Images portfolio/GwenPP.jpg" alt="Profile" class="profile-image rounded-circle">
+                    </div>
+                    
+                    <!-- Name and Title -->
+                    <div class="text-center mb-3">
+                        <h2 class="fw-bold fs-4 mb-2">REY Mélodie</h2>
+                        <span class="badge-custom">Junior Web Dev</span>
+                    </div>
+                    
+                    <!-- Social Media Icons -->
+                    <div class="d-flex justify-content-center gap-3 mb-4 flex-wrap">
+                        <a href="#" class="social-icon d-flex align-items-center justify-content-center rounded-circle text-decoration-none"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon d-flex align-items-center justify-content-center rounded-circle text-decoration-none"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-icon d-flex align-items-center justify-content-center rounded-circle text-decoration-none"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon d-flex align-items-center justify-content-center rounded-circle text-decoration-none"><i class="fab fa-figma"></i></a>
+                        <a href="#" class="social-icon d-flex align-items-center justify-content-center rounded-circle text-decoration-none"><i class="fab fa-paypal"></i></a>
+                    </div>  
+                    
+                    <!-- Contact Details -->
+                    <div class="mb-4 small contact-section">
+                        <div class="contact-item d-flex align-items-center mb-2">
+                            <i class="fas fa-phone me-2"></i>
+                            <span>07 57 07 10 46</span>
+                        </div>
+                        <hr>
+                        <div class="contact-item d-flex align-items-center mb-2">
+                            <i class="fas fa-envelope me-2"></i>
+                            <span>melodie.rey@ecole-hexagone.com</span>
+                        </div>
+                        <hr>
+                        <div class="contact-item d-flex align-items-center mb-2">
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            <span>Versailles, France</span>
+                        </div>
+                        <hr>
+                        <div class="contact-item d-flex align-items-center mb-2">
+                            <i class="fas fa-calendar me-2"></i>
+                            <span>24, JUL. 2004</span>
+                        </div>
+                    </div>
+                    
+                    <!-- View Resume Button -->
+                    <button class="btn btn-resume w-100 fw-semibold">View Resume</button>
+                </div>
+            </div>
+            
+            <!-- Main Content Area -->  
+            <div class="col-lg-8">
+                <div class="card h-100" style="min-height: 600px;">
+                    <div class="card-body p-4">
+                        <!-- About Section -->
+                        <div id="about-section" class="content-section active">
+                            <h2 class="section-title fw-bold mb-4">About</h2>
+                            <div class="about-content lh-lg">
+                                <p class="mb-3">
+                                    I'm a <strong>passionate tech enthusiast</strong> with a deep interest in 
+                                    <strong>Web and App Development</strong>. Currently pursuing my B.Tech, I've had 
+                                    the opportunity to work as an <strong>SDE Intern at Company A</strong>, where I 
+                                    honed my skills in <strong>Flutter Development, UI/UX Design, React.js, and Tailwind CSS</strong> 
+                                    for front-end, and <strong>Node.js and Express.js</strong> for backend.
+                                </p>
+                                <p class="mb-3">
+                                    One of my proudest achievements is ranking in the <strong>Top 10 Teams at hackathon</strong> 
+                                    hosted by <strong>Zyc org at CSF, Gujarat</strong>. As a UI/UX Designer, I've designed 
+                                    several apps/websites that are now in production.
+                                </p>
+                                <p>
+                                    I also completed an internship as a <strong>Flutter Developer, UI/UX Designer and Java Developer</strong>, 
+                                    which provided me with a <strong>holistic understanding on front-end and back-end technologies, 
+                                    as well as user experience</strong>.
+                                </p>
+                            </div>
+                            
+                            <h2 class="section-title fw-bold mt-5 mb-4">What I Do</h2>
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <div class="service-card card h-100">
+                                        <div class="card-body d-flex p-0 align-items-stretch">
+                                            <div class="col-3 p-0 d-flex">
+                                                <img src="./Images portfolio/HollowKnightVertical.jpg" alt="Web Development" class="img-fluid w-100 rounded-start" style="object-fit: cover;">
+                                            </div>
+                                            <div class="col-9 p-4 d-flex flex-column">
+                                                <h5 class="card-title fw-semibold mb-2">Web Front-End Development</h5>
+                                                <p class="card-text lh-base mb-0">
+                                                    With a robust proficiency in <strong>React.js</strong>. I excel at transforming design concepts into dynamic, user-friendly websites.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="service-card card h-100">
+                                        <div class="card-body d-flex p-0 align-items-stretch">
+                                            <div class="col-3 p-0 d-flex">
+                                                <img src="./Images portfolio/HollowKnightVertical2.jpg" alt="UI/UX Design" class="img-fluid w-100 rounded-start" style="object-fit: cover;">
+                                            </div>
+                                            <div class="col-9 p-4 d-flex flex-column">
+                                                <h5 class="card-title fw-semibold mb-2">UI/UX Designing</h5>
+                                                <p class="card-text lh-base mb-0">
+                                                    With strong expertise in UI/UX design, I excel at creating intuitive and visually engaging user experiences, translating user needs into seamless, impactful Designs.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="service-card card h-100">
+                                        <div class="card-body d-flex p-0 align-items-stretch">
+                                            <div class="col-3 p-0 d-flex">
+                                                <img src="./Images portfolio/OctopathVertical.png" alt="Backend Development" class="img-fluid w-100 rounded-start" style="object-fit: cover;">
+                                            </div>
+                                            <div class="col-9 p-4 d-flex flex-column">
+                                                <h5 class="card-title fw-semibold mb-2">Back-End Development</h5>
+                                                <p class="card-text lh-base mb-0">
+                                                    Skilled in <strong>Node.js, Express.js, Java</strong> to build scalable backend systems and efficient server-side solutions using databases like <strong>MongoDB and MySQL</strong> for dynamic applications.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="service-card card h-100">
+                                        <div class="card-body d-flex p-0 align-items-stretch">
+                                            <div class="col-3 p-0 d-flex">
+                                                <img src="./Images portfolio/StardewVertical.jpg" alt="Flutter Development" class="img-fluid w-100 rounded-start" style="object-fit: cover;">
+                                            </div>
+                                            <div class="col-9 p-4 d-flex flex-column">
+                                                <h5 class="card-title fw-semibold mb-2">Flutter App Development</h5>
+                                                <p class="card-text lh-base mb-0">
+                                                    Proficient in <strong>Flutter and Firebase</strong> I build cross-platform, high-performance mobile apps with real-time data and seamless backend integration.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Experience Section -->
+                        <div id="experience-section" class="content-section">
+                            <h2 class="section-title fw-bold mb-4">Education</h2>
+                            <div class="row g-3 mb-5">
+                                <div class="col-md-6">
+                                    <div class="card h-100">
+                                        <div class="card-body">
+                                            <h6 class="small mb-2">2021 - 2025</h6>
+                                            <h5 class="fw-semibold fs-6 mb-2">B.Tech (IT) from CSPIT, CHARUSAT</h5>
+                                            <p class="small mb-0">9.18 CGPA till 6th Sem</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card h-100">
+                                        <div class="card-body">
+                                            <h6 class="small mb-2">2019 - 2020</h6>
+                                            <h5 class="fw-semibold fs-6 mb-2">HSC P.P.SAVANI, Surat</h5>
+                                            <p class="small mb-0">86%</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <h2 class="section-title fw-bold mb-4">Experience</h2>
+                            <div>
+                                <div class="experience-item card mb-3">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-start">
+                                            <div class="card me-3" style="width: 80px; height: 80px; min-width: 80px;">
+                                                <img src="./Images portfolio/SilksongAlbum.jpg" alt="CompanyA Logo" class="img-fluid w-100 h-100" style="object-fit: cover; border-radius: 12px;">
+                                            </div>
+                                            <div class="flex-grow-1 small">
+                                                <p class="mb-1"><strong>Company: CompanyA</strong></p>
+                                                <p class="mb-1"><strong>Role:</strong> Software Developer Engineer Intern</p>
+                                                <p class="mb-0"><strong>Duration:</strong> July / 2024 - Jan / 2025 (6 month)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="experience-item card mb-3">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-start">
+                                            <div class="card me-3" style="width: 80px; height: 80px; min-width: 80px;">
+                                                <img src="./Images portfolio/MIAAlbum.jpg" alt="CompanyB Logo" class="img-fluid w-100 h-100" style="object-fit: cover; border-radius: 12px;">
+                                            </div>
+                                            <div class="flex-grow-1 small">
+                                                <p class="mb-1"><strong>Company: CompanyB</strong></p>
+                                                <p class="mb-1"><strong>Role:</strong> UI/UX Designer Intern</p>
+                                                <p class="mb-0"><strong>Duration:</strong> Oct / 2023 - Feb / 2024 (4 month)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="experience-item card mb-3">
+                                    <div class="card-body">
+                                        <div class="d-flex align-items-start">
+                                            <div class="card me-3" style="width: 80px; height: 80px; min-width: 80px;">
+                                                <img src="./Images portfolio/OctopathAlbum.jpg" alt="CompanyC Logo" class="img-fluid w-100 h-100" style="object-fit: cover; border-radius: 12px;">
+                                            </div>
+                                            <div class="flex-grow-1 small">
+                                                <p class="mb-1"><strong>Company: CompanyC</strong></p>
+                                                <p class="mb-1"><strong>Role:</strong> Flutter Developer Intern</p>
+                                                <p class="mb-0"><strong>Duration:</strong> May / 2023 - Jun / 2023 (2 month)</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Projects Section -->
+                        <div id="projects-section" class="content-section">
+                            <h2 class="section-title fw-bold mb-4">Projects</h2>
+                            <div class="row g-4">
+                                <div class="col-md-6">
+                                    <div class="project-card card h-100">
+                                        <div class="card-body">
+                                            <img src="./Images portfolio/Silksong-Organ.jpg" alt="Resto Mania" class="img-fluid rounded mb-3 w-100" style="height: 200px; object-fit: cover;">
+                                            <h5 class="card-title fw-semibold mb-2">Resto Mania (Flutter)</h5>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="project-card card h-100">
+                                        <div class="card-body">
+                                            <img src="./Images portfolio/Silksong-MountFay.jpg" alt="Furniture Website" class="img-fluid rounded mb-3 w-100" style="height: 200px; object-fit: cover;">
+                                            <h5 class="card-title fw-semibold mb-2">Furniture Website (React + PHP)</h5>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="project-card card h-100">
+                                        <div class="card-body">
+                                            <img src="./Images portfolio/OctopathSai.png" alt="E-Learning Website" class="img-fluid rounded mb-3 w-100" style="height: 200px; object-fit: cover;">
+                                            <h5 class="card-title fw-semibold mb-2">Case Study E - Learning Website</h5>
+                                            <a href="#" class="project-link small fw-medium text-decoration-underline">Visit Behance</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="project-card card h-100">
+                                        <div class="card-body">
+                                            <img src="./Images portfolio/OctopathRoqueIsland.png" alt="Responsive Design" class="img-fluid rounded mb-3 w-100" style="height: 200px; object-fit: cover;">
+                                            <h5 class="card-title fw-semibold mb-2">Responsive Design Demo (Figma)</h5>
+                                            <a href="#" class="project-link small fw-medium text-decoration-underline">Visit Figma Community</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="project-card card h-100">
+                                        <div class="card-body">
+                                            <img src="./Images portfolio/CelesteCh1.jpg" alt="Industri Metrics" class="img-fluid rounded mb-3 w-100" style="height: 200px; object-fit: cover;">
+                                            <h5 class="card-title fw-semibold mb-2">Industri Metrics - Android App</h5>
+                                            <a href="#" class="project-link small fw-medium text-decoration-underline">Visit PlayStore</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="project-card card h-100">
+                                        <div class="card-body">
+                                            <img src="./Images portfolio/CelesteCh9.png" alt="Wallpaper App" class="img-fluid rounded mb-3 w-100" style="height: 200px; object-fit: cover;">
+                                            <h5 class="card-title fw-semibold mb-2">Wallpaper App - Android App</h5>
+                                            <a href="#" class="project-link small fw-medium text-decoration-underline">Visit PlayStore</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Skills Section -->
+                        <div id="skills-section" class="content-section">
+                            <h2 class="section-title fw-bold mb-4">Skills</h2>
+                            <div class="row g-3 mb-5">
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fas fa-hippo fa-2x text-primary"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Flutter</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fab fa-android fa-2x text-success"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Android</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fas fa-fire fa-2x text-danger"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Firebase</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fab fa-node-js fa-2x text-success"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Node Js</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fab fa-react fa-2x text-info"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">React</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fas fa-code fa-2x text-dark"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Express</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fas fa-leaf fa-2x text-success"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Mongo DB</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fas fa-database fa-2x text-primary"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">My Sql</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fab fa-css3-alt fa-2x text-info"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">TailWind CSS</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fab fa-bootstrap fa-2x text-primary"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Bootstrap</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fab fa-java fa-2x text-danger"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Java</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fas fa-code fa-2x text-primary"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">C++</small>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <h2 class="section-title fw-bold mb-4">Tools & Software</h2>
+                            <div class="row g-3">
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fab fa-figma fa-2x text-danger"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Figma</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fas fa-palette fa-2x text-primary"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Corel Draw</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fas fa-wand-sparkles fa-2x text-info"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Tablue</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fab fa-shopify fa-2x text-success"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Shopify</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fab fa-wordpress fa-2x text-dark"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">WordPress</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fab fa-github fa-2x text-dark"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Github</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fas fa-chart-line fa-2x text-warning"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Power Bi</small>
+                                    </div>
+                                </div>
+                                <div class="col-3 col-md-2">
+                                    <div class="skill-card text-center p-3 h-100">
+                                        <div class="icon-box mx-auto mb-2 d-flex align-items-center justify-content-center">
+                                            <i class="fab fa-docker fa-2x text-primary"></i>
+                                        </div>
+                                        <small class="d-block fw-medium">Docker</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Contact Section -->
+                        <div id="contact-section" class="content-section">
+                            <h2 class="section-title fw-bold mb-4">Contact Me</h2>
+                            <form class="w-100">
+                                <div class="mb-3">
+                                    <label for="email" class="form-label fw-semibold">Email Address</label>
+                                    <input type="email" class="form-control w-100" id="email" placeholder="Enter your email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label fw-semibold">Subject</label>
+                                    <input type="text" class="form-control w-100" id="subject" placeholder="Enter subject" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label fw-semibold">Message</label>
+                                    <textarea class="form-control w-100" id="message" rows="5" placeholder="Enter your message" required></textarea>
+                                </div>
+                                <div class="text-end">
+                                    <button type="submit" class="btn btn-resume fw-semibold">Submit</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Navigation Sidebar -->
+            <div class="col-12 col-lg-1 sticky-bottom z-3">
+                <div class="nav-sidebar card">
+                    <div class="card-body d-flex flex-row flex-lg-column align-items-center justify-content-center py-4 gap-3">
+                        <a href="#" class="nav-item d-flex flex-column align-items-center text-center text-decoration-none active" data-section="about">
+                            <i class="fas fa-user mb-1"></i>
+                            <span>About</span>
+                        </a>
+                        <a href="#" class="nav-item d-flex flex-column align-items-center text-center text-decoration-none" data-section="experience">
+                            <i class="fas fa-briefcase mb-1"></i>
+                            <span>Experience</span>
+                        </a>
+                        <a href="#" class="nav-item d-flex flex-column align-items-center text-center text-decoration-none" data-section="projects">
+                            <i class="fas fa-folder mb-1"></i>
+                            <span>Projects</span>
+                        </a>
+                        <a href="#" class="nav-item d-flex flex-column align-items-center text-center text-decoration-none" data-section="skills">
+                            <i class="fas fa-shield-alt mb-1"></i>
+                            <span>Skills</span>
+                        </a>
+                        <a href="#" class="nav-item d-flex flex-column align-items-center text-center text-decoration-none" data-section="contact">
+                            <i class="fas fa-envelope mb-1"></i>
+                            <span>Contact</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
